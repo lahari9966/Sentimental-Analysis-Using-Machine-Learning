@@ -1,2 +1,1 @@
-# Sentimental-Analysis-Using-Machine-Learning
-Sentimental Analysis Using Machine Learning
+# Sentiment-Analysis-Mahcine-Learning-NLP-Project
